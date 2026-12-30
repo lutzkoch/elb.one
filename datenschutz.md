@@ -1,6 +1,6 @@
 # Datenschutzerklärung elb.one
 
-Stand: 25. Dezember 2026
+Stand: 30. Dezember 2026
 
 ## 1. Verantwortlicher und Kontakt
 
@@ -36,7 +36,7 @@ Wir verkaufen keine Daten und zeigen keine Werbung.
 
 ## 5. Übertragung Ihrer Gesundheitswerte, Verläufe und Strecken (freiwillig)
 
-Wenn Sie die Übertragung einschalten (Einwilligung `sync-2026-12-v6`), überträgt die App Werte aus Apple Health und Ihren Trainingsdaten auf unsere Server, damit Sie sie auch in der Web-App sehen und wir Kennzahlen berechnen können. Dazu gehören: Tageswerte und Rohwerte pro Tag oder Nacht (zum Beispiel Schlafdauer und Schlafphasen, Bettzeit, Herzfrequenzvariabilität, Ruhepuls, Atemfrequenz, Handgelenktemperatur, VO2max, Schritte, aktive Energie, Grundumsatz, Gewicht, Alter, biologisches Geschlecht), Tagessummen der Ernährung einschließlich der Namen der gegessenen Pflanzen, Ihr Befinden, Ihre Schwellenwerte (Leistung, Pace, Herzfrequenz, Schwimmen), Kennzahlen Ihrer Einheiten, der Verlauf einer Einheit (Herzfrequenz, Leistung, Tempo, Höhe, Kadenz im Raster von 30 bzw. 60 Sekunden) und die Runden, Verfügbarkeit und Wettkampfziel. Nicht übertragen werden Fotos, einzelne Mahlzeiten, Laborwerte, sekundengenaue Rohdaten, Ihr Standort und Zugangsdaten zu anderen Diensten. Die genaue Liste steht im Einwilligungstext in der App.
+Wenn Sie die Übertragung einschalten (Einwilligung `sync-2026-12-v7`), überträgt die App Werte aus Apple Health und Ihren Trainingsdaten auf unsere Server, damit Sie sie auch in der Web-App sehen und wir Kennzahlen berechnen können. Dazu gehören: Tageswerte und Rohwerte pro Tag oder Nacht (zum Beispiel Schlafdauer und Schlafphasen, Bettzeit, Herzfrequenzvariabilität, Ruhepuls, Atemfrequenz, Handgelenktemperatur, VO2max, Schritte, aktive Energie, Grundumsatz, Gewicht, Körpergröße, Alter, biologisches Geschlecht), Tagessummen der Ernährung einschließlich der Namen der gegessenen Pflanzen, Ihr Befinden, Ihre Sportarten und Trainingsvorlieben (zum Beispiel Erfahrung, Krafttraining, bevorzugte Tage für lange Einheiten, Belastungsrhythmus, Länge Ihres Schwimmbads), Ihre Ernährungsziele (zum Beispiel Richtwert-Quelle, Energie, Protein, Fett, Ballaststoffe, Kaloriendefizit), Ihre Schwellenwerte (Leistung, Pace, Herzfrequenz, Schwimmen), Kennzahlen Ihrer Einheiten, der Verlauf einer Einheit (Herzfrequenz, Leistung, Tempo, Höhe, Kadenz im Raster von 30 bzw. 60 Sekunden) und die Runden, Verfügbarkeit und Wettkampfziel. Nicht übertragen werden Fotos, einzelne Mahlzeiten, Laborwerte, sekundengenaue Rohdaten, Ihr Standort und Zugangsdaten zu anderen Diensten. Diese Einstellungen können Sie in der App und in der Web-App ändern; sie sind auf beiden gleich. Die genaue Liste steht im Einwilligungstext in der App.
 
 - **Zweck:** Anzeige und Auswertung in App und Web-App, Berechnung von Kennzahlen (Schlafscore, Readiness, Trainingsbelastung, Fitness, Ermüdung, Form), Trainingsplanung. Keine Werbung, kein Verkauf.
 - **Rechtsgrundlage:** Ihre ausdrückliche Einwilligung, Art. 9 Abs. 2 lit. a und Art. 6 Abs. 1 lit. a DSGVO.
